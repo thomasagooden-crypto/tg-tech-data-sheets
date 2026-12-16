@@ -26,16 +26,16 @@ e.g. `https://raw.githubusercontent.com/thomasagooden-crypto/tg-tech-data-sheets
 | Hose tails and joiners | `pdf/hose-tails` | 48 |
 | Metal jumper valves | `pdf/jumper-valves` | 9 |
 | Kinco nuts | `pdf/kinco-nuts` | 8 |
-| Meter couplings | `pdf/meter-couplings` | 1 |
+| Meter couplings | `pdf/meter-couplings` | 4 |
 | Meter flanges | `pdf/meter-flanges` | 3 |
 | SAE 45° flare | `pdf/sae-flare` | 16 |
 | Sockets | `pdf/sockets` | 22 |
 | Tees | `pdf/tees` | 12 |
 | Valves | `pdf/valves` | 2 |
 
-Sheets are added under `pdf/` only once every dimension is known. **Live total: 374.**
+Sheets are added under `pdf/` only once every dimension is known. **Live total: 377.**
 
-Sheets waiting on measurements sit under `incomplete/` (189) and must not be shown on the website. `Measurements_Needed.xlsx` lists what's missing.
+Sheets waiting on measurements sit under `incomplete/` (187) and must not be shown on the website. `Measurements_Needed.xlsx` lists what's missing.
 
 Parts in `no_datasheet.csv` (68) don't get a sheet. The website shouldn't show a data sheet button for them.
 
@@ -49,7 +49,7 @@ Parts in `no_datasheet.csv` (68) don't get a sheet. The website shouldn't show a
 | `incomplete/flare-compression` | 14 |
 | `incomplete/hose-cocks` | 8 |
 | `incomplete/hose-tails` | 3 |
-| `incomplete/meter-couplings` | 12 |
+| `incomplete/meter-couplings` | 10 |
 | `incomplete/sae-flare` | 12 |
 | `incomplete/stopcocks` | 26 |
 | `incomplete/sub-meter-kits` | 3 |
