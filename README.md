@@ -20,7 +20,7 @@ e.g. `https://raw.githubusercontent.com/thomasagooden-crypto/tg-tech-data-sheets
 | Caps and plugs | `pdf/caps-plugs` | 25 |
 | Elbows | `pdf/elbows` | 24 |
 | Extension pieces | `pdf/extension-pieces` | 6 |
-| Ferrule bends | `pdf/ferrule-bends` | 14 |
+| Ferrule bends | `pdf/ferrule-bends` | 15 |
 | Flare compression | `pdf/flare-compression` | 6 |
 | Hex nipples | `pdf/hex-nipples` | 40 |
 | Hose tails and joiners | `pdf/hose-tails` | 48 |
@@ -33,7 +33,7 @@ e.g. `https://raw.githubusercontent.com/thomasagooden-crypto/tg-tech-data-sheets
 | Tees | `pdf/tees` | 12 |
 | Valves | `pdf/valves` | 2 |
 
-Sheets are added under `pdf/` only once every dimension is known. **Live total: 373.**
+Sheets are added under `pdf/` only once every dimension is known. **Live total: 374.**
 
 Sheets waiting on measurements sit under `incomplete/` (189) and must not be shown on the website. `Measurements_Needed.xlsx` lists what's missing.
 
